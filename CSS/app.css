@@ -1,0 +1,844 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
+@font-face {
+  font-family: "Circular Std";
+  src: url("./fonts/CircularStd-Regular.woff2") format("woff2"), url("./fonts/CircularStd-Regular.woff") format("woff"), url("./fonts/CircularStd-Regular.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+* a {
+  cursor: pointer;
+}
+
+.cont {
+  max-width: 1565px;
+  margin: 0 auto;
+}
+
+body {
+  background: #FFFFFF;
+}
+
+header {
+  padding: 46px 0 0;
+  overflow: hidden;
+}
+header nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header nav ul {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+header nav ul li a h1 {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+header nav ul li {
+  display: flex;
+  gap: 10px;
+}
+header nav ul li a {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #050038;
+}
+header nav ul li button {
+  padding: 13px 33px;
+  border: 0;
+  border-radius: 30px;
+  background: #0555FF;
+  color: #FFFFFF;
+}
+header nav ul li img {
+  display: none;
+}
+
+main .sectionTitle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .sectionTitle .title {
+  padding-top: 118px;
+}
+main .sectionTitle .title h1 {
+  font-weight: 900;
+  font-size: 96px;
+  line-height: 120px;
+  font-family: Inter;
+  line-height: 100%;
+  letter-spacing: 0%;
+  width: 953px;
+  text-align: center;
+  color: #050038;
+}
+main .sectionTitle .title .text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .sectionTitle .title .text p {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  text-align: center;
+  width: 605px;
+  padding-top: 35px;
+}
+main .sectionTitle .title .titleBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 40px;
+  padding-bottom: 100px;
+}
+main .sectionTitle .title .titleBtn .btn1 {
+  padding: 20px 36px;
+  background-color: #0555FF;
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  border: 0;
+  border-radius: 30px;
+  color: #FFFFFF;
+  cursor: pointer;
+}
+main .sectionTitle .title .titleBtn .btn2 {
+  padding: 20px 36px;
+  background-color: #FFFFFF;
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  border-radius: 30px;
+  border: 0;
+  color: #0555FF;
+  cursor: pointer;
+}
+main .sectionImg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+main .sectionImg .cardImg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .sectionLInkImg {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .sectionLInkImg .link {
+  text-align: center;
+}
+main .sectionLInkImg .link p {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  padding-bottom: 25px;
+}
+main .sectionLInkImg .link .companiyLink {
+  display: flex;
+  gap: 51px;
+  padding-bottom: 60px;
+}
+main .sectionLInkImg .link .page {
+  padding-bottom: 100px;
+}
+main .sectionData {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .sectionData .data {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+main .sectionData .data h1 {
+  font-family: Circular Std;
+  font-weight: 700;
+  font-size: 42px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  width: 810px;
+}
+main .sectionData .data p {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  text-align: center;
+  padding-top: 30px;
+  width: 780px;
+  padding-bottom: 50px;
+}
+main .sectionData .data .dataBtn {
+  width: 245px;
+  height: 50px;
+  border-radius: 30px;
+  background: rgba(5, 85, 255, 0.1019607843);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 150px;
+}
+main .sectionData .data .dataBtn button {
+  color: #0555FF;
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  text-align: center;
+  border: 0;
+}
+main .sectionDevalop .devalopCard {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .sectionDevalop .devalopCard .devalopBox h1 {
+  font-family: Circular Std;
+  font-weight: 900;
+  font-size: 72px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: start;
+  margin-bottom: 30px;
+}
+main .sectionDevalop .devalopCard .devalopBox p {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  width: 540px;
+  margin-bottom: 60px;
+}
+main .sectionDevalop .devalopCard .devalopBox h2 {
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: start;
+}
+main .sectionDevalop .devalopCard .sectionBuild {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .sectionDevalop .devalopCard .sectionBuild .buildCard {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .sectionBuild .devalopCard {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .sectionBuild .devalopCard .devalopBox h1 {
+  font-family: Circular Std;
+  font-weight: 900;
+  font-size: 72px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: start;
+  margin-bottom: 30px;
+}
+main .sectionBuild .devalopCard .devalopBox p {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  width: 540px;
+  margin-bottom: 60px;
+}
+main .sectionBuild .devalopCard .devalopBox h2 {
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: start;
+}
+main .sectionBuild .devalopCard .sectionBuild {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .sectionBuild .devalopCard .sectionBuild .buildCard {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .sectionUpdata .devalopCard {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .sectionUpdata .devalopCard .devalopBox h1 {
+  font-family: Circular Std;
+  font-weight: 900;
+  font-size: 72px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: start;
+  margin-bottom: 30px;
+}
+main .sectionUpdata .devalopCard .devalopBox p {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  width: 540px;
+  margin-bottom: 60px;
+}
+main .sectionUpdata .devalopCard .devalopBox h2 {
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: start;
+}
+main .sectionUpdata .devalopCard .sectionBuild {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .sectionUpdata .devalopCard .sectionBuild .buildCard {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .sectionTwitter {
+  background: #F8F8FA;
+  padding: 150px 0;
+}
+main .sectionTwitter .TwiterTitle p {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+main .sectionTwitter .TwiterTitle h1 {
+  font-family: Circular Std;
+  font-weight: 900;
+  font-size: 72px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-top: 40px;
+}
+main .TwitterCard .twitterBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .TwitterCard .twitterBox .twitterBlock {
+  margin-top: 70px;
+  flex-direction: column;
+  background: #FFFFFF;
+  border-radius: 10px;
+  border-width: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px 20px;
+  margin-left: 30px;
+}
+main .TwitterCard .twitterBox .twitterBlock .person {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .TwitterCard .twitterBox .twitterBlock .person .name1 {
+  display: flex;
+  flex-direction: column;
+}
+main .TwitterCard .twitterBox .twitterBlock .person .name1 .name {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+main .TwitterCard .twitterBox .twitterBlock .person .name1 .name h2 {
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 16px;
+  leading-trim: NONE;
+  line-height: 24px;
+  letter-spacing: 0%;
+}
+main .TwitterCard .twitterBox .twitterBlock .person .name1 p {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: #596068;
+}
+main .TwitterCard .twitterBox .twitterBlock .person .img {
+  padding-left: 170px;
+}
+main .TwitterCard .twitterBox .twitterBlock .personText .text1 {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  color: #050038;
+  width: 360px;
+  padding: 15px 0 0;
+  padding-bottom: 30px;
+}
+main .TwitterCard .twitterBox .twitterBlock .personText .text2 {
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  width: 360px;
+  color: #050038;
+}
+main .sectionEnd {
+  background: #130C3A;
+}
+main .sectionEnd .endImg {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+main .sectionEnd .endTitle {
+  padding-bottom: 40px;
+}
+main .sectionEnd .endTitle h1 {
+  font-family: Inter;
+  font-weight: 900;
+  font-size: 72px;
+  line-height: 85px;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #FFFFFF;
+}
+main .sectionEnd .input {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main .sectionEnd .input #text {
+  width: 528px;
+  height: 80px;
+  border-width: 1px;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.5019607843);
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  text-align: start;
+  padding-left: 10px;
+  background: #130C3A;
+  color: #FFFFFF;
+}
+main .sectionEnd .input #submit {
+  width: 221px;
+  height: 80px;
+  opacity: 1;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 32px;
+  letter-spacing: 0%;
+  text-align: center;
+  background-color: #0555FF;
+  color: #FFFFFF;
+  border: 0;
+}
+
+footer {
+  background: #130C3A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 150px 0 0;
+}
+footer nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 111px;
+}
+footer nav ul li img {
+  padding-bottom: 19px;
+  padding-top: 19px;
+}
+footer nav ul li a {
+  padding-bottom: 19px;
+  font-family: Inter;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  color: #7884A6;
+}
+footer nav ul li a h2 {
+  font-family: Inter;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #FFFFFF;
+  padding-bottom: 19px;
+}
+footer .footer {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: center;
+  padding: 20px 0;
+  margin-top: 50px;
+}
+footer .footer h1 {
+  align-items: center;
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #fff;
+}
+
+@media (max-width: 1440px) {
+  header {
+    padding-left: 20px;
+    padding-right: 20px;
+    overflow: hidden;
+  }
+}
+@media (max-width: 1024px) {
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  header nav ul {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+  }
+  header nav ul li h1 {
+    padding-right: 10px;
+  }
+  main {
+    overflow: hidden;
+  }
+  main .sectionTitle {
+    overflow: hidden;
+  }
+  main .sectionTitle .title h1 {
+    font-size: 70px;
+  }
+  main .sectionTitle .title p {
+    font-size: 20px;
+  }
+  main .sectionImg .cardImg .img2 {
+    width: 766px;
+    height: 706px;
+  }
+  main .sectionImg .cardImg .img1 {
+    width: 100px;
+  }
+  main .sectionDevalop {
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  main .sectionDevalop .devalopCard h1 {
+    font-size: 40px;
+  }
+  main .sectionDevalop .devalopCard p {
+    font-size: 16px;
+  }
+  main .sectionDevalop .developImg img {
+    width: 458px;
+    height: 366px;
+  }
+  main .sectionBuild {
+    overflow: hidden;
+  }
+  main .sectionBuild .devalopCard h1 {
+    font-size: 40px;
+  }
+  main .sectionBuild .devalopCard p {
+    font-size: 16px;
+  }
+  main .sectionBuild .developImg img {
+    width: 458px;
+    height: 366px;
+  }
+  main .sectionUpdata {
+    overflow: hidden;
+  }
+  main .sectionUpdata .devalopCard h1 {
+    font-size: 40px;
+  }
+  main .sectionUpdata .devalopCard p {
+    font-size: 16px;
+  }
+  main .sectionUpdata .developImg img {
+    width: 458px;
+    height: 366px;
+  }
+  footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  .sectionTwitter {
+    flex-wrap: wrap;
+  }
+  .sectionTwitter h1 {
+    font-size: 20px;
+  }
+  .sectionTwitter .TwitterCard {
+    flex-wrap: wrap;
+  }
+  .sectionTwitter .TwitterCard .twitterBox {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 768px) {
+  header {
+    padding-top: 10px;
+  }
+  header nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  header nav ul li img {
+    display: flex;
+  }
+  header nav ul li a {
+    display: none;
+  }
+  header nav ul li button {
+    display: none;
+  }
+  main .sectionTitle .title h1 {
+    font-size: 50px;
+  }
+  main .sectionTitle .title p {
+    font-size: 18px;
+  }
+  main .sectionImg .cardImg .img1 {
+    width: 107px;
+    height: 431px;
+  }
+  main .sectionImg .cardImg .img2 {
+    width: 500px;
+    height: 300px;
+  }
+  main .sectionLInkImg .link p {
+    padding-top: 30px;
+  }
+  main .sectionLInkImg .link .companiyLink img {
+    width: 73px;
+    height: 32px;
+  }
+  main .sectionData .data h1 {
+    font-size: 30px;
+  }
+  main .sectionData .data p {
+    font-size: 16px;
+    width: 605px;
+  }
+  main .sectionDevalop .devalopCard .devalopBox h1 {
+    font-size: 50px;
+  }
+  main .sectionDevalop .devalopCard .devalopBox p {
+    width: 310px;
+  }
+  main .sectionDevalop .devalopCard .developImg {
+    width: 358px;
+    height: 266px;
+  }
+  main .sectionBuild {
+    padding: 50px 0;
+  }
+  main .sectionBuild .devalopCard .devalopBox h1 {
+    font-size: 50px;
+  }
+  main .sectionBuild .devalopCard .devalopBox p {
+    width: 310px;
+  }
+  main .sectionUpdata {
+    padding: 50px 0;
+    padding-left: 30px;
+  }
+  main .sectionUpdata .devalopCard .devalopBox h1 {
+    font-size: 50px;
+  }
+  main .sectionUpdata .devalopCard .devalopBox p {
+    width: 310px;
+  }
+  main .sectionTwitter .TwiterTitle h1 {
+    font-size: 50px;
+  }
+  footer nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+  }
+}
+/* === MOBILE 412px === */
+@media (max-width: 425px) {
+  /* HEADER */
+  header nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+  }
+  header nav ul {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 8px;
+  }
+  header nav button {
+    width: 100%;
+  }
+  /* TITLE */
+  .sectionTitle h1 {
+    font-size: 24px;
+    line-height: 1.3;
+    text-align: center;
+  }
+  .sectionTitle p {
+    font-size: 14px;
+    text-align: center;
+  }
+  .titleBtn {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  /* IMAGES */
+  .sectionImg .cardImg {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+  .sectionImg img {
+    width: 100%;
+    height: auto;
+  }
+  /* LINK COMPANY LOGOS */
+  .companiyLink {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+  /* DEVELOP/BUILD/UPDATE */
+  .devalopCard {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+  .devalopCard img {
+    width: 100%;
+    height: auto;
+  }
+  /* TWITTER */
+  .TwitterCard {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .twitterBox {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  /* END FORM */
+  .sectionEnd .input {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .sectionEnd input[type=email],
+  .sectionEnd input[type=button] {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+  }
+  /* FOOTER */
+  footer nav {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  footer nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+  footer .footer h1 {
+    font-size: 14px;
+    text-align: center;
+  }
+}/*# sourceMappingURL=app.css.map */
